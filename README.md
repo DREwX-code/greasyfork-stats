@@ -106,7 +106,7 @@ The interface and generated cards support 16 languages. Use the language code in
 | `es` | Español          |
 | `pt` | Português        |
 | `zh` | 中文             |
-| `hi` | हिन्दी           |
+| `hi` | हिन्दी            |
 | `de` | Deutsch          |
 | `it` | Italiano         |
 | `ja` | 日本語           |
